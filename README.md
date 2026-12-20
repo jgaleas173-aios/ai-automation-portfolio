@@ -23,7 +23,7 @@ My design approach: time-aware source records, a separate advisory reasoning lay
 | Case study | Problem addressed | Publicly documented evidence |
 | --- | --- | --- |
 | **[DIGITAL TWIN](case-studies/digital-twin.md)** | Personal AI can confuse historical memory, inference, and recommendation. | Private project README establishes the objective and research roadmap; conceptual architecture and proposed checks published here. |
-| **[AI OS Gateway](case-studies/ai-os-gateway.md)** | An AI-generated action request is not execution authority. | Private source structure and a passing, revision-specific GitHub Actions run were inspected; not independently reproduced here. |
+| **[AI OS Gateway](case-studies/ai-os-gateway.md)** | Can an assistant substitute a different drawing revision after approval? | [Explore four recorded checks](case-studies/gateway-drawing-approval.md) and the comparison tests a separate AI reviewer ran on the private prototype. |
 | **[AI OS Control Center](case-studies/ai-os-control-center.md)** | Project dashboards can be mistaken for approval or execution authority. | Private source and repository-level static checks were inspected; no live runtime validation claimed here. |
 | **[WorkflowKits](case-studies/workflowkits.md)** | Multi-stage AI development can lose scope, review independence, or its evidence trail. | A private source archive and governing documents were inspected; no fresh CI run established. |
 
@@ -51,4 +51,4 @@ The operational source repositories are intentionally private to protect working
 
 For hiring teams, start with [DIGITAL TWIN](case-studies/digital-twin.md), then review the [project map](architecture-overview.md) and the other case studies based on the role.
 
-*Portfolio evidence snapshot: October 8, 2026. Individual case studies identify their own evidence boundaries.*
+*The original evidence snapshot dates to October 8, 2026. The Gateway drawing walkthrough was added on December 20, 2026.*

@@ -4,6 +4,10 @@
 
 **Separating AI-generated intent from permission to execute.**
 
+**[Drawing approval walkthrough](gateway-drawing-approval.md)** · December 20, 2026
+
+A simulated reviewer approved Revision B of a drawing. Gateway blocked a switch to C under the same request ID. Explore the four recorded outcomes and the comparison tests that explain the result.
+
 ## Problem
 
 An AI model can propose a useful action without having authority to perform it. A controlled workflow needs a separate way to identify the operation, check its permitted scope, and handle uncertain outcomes without silently expanding permissions.
