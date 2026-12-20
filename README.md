@@ -2,7 +2,7 @@
 
 **Technical operations · AI-assisted systems design · Controlled execution · Evidence-based delivery**
 
-[GitHub profile](https://github.com/jgaleas173-aios) · [LinkedIn](https://www.linkedin.com/in/jonathan-galeas/) · [Conceptual project map](architecture-overview.md)
+[GitHub profile](https://github.com/jgaleas173-aios) · [LinkedIn](https://www.linkedin.com/in/jonathan-galeas/) · [Conceptual project map](architecture-overview.md) · **[Try the Gateway demo](https://jgaleas173-aios.github.io/ai-automation-portfolio/demos/drawing-approval.html)**
 
 I lead requirements, architectural decisions, workflow design, and evidence reconciliation in personal AI-assisted engineering projects. My background in engineering document control informs an approach built around **scope, provenance, revision integrity, and explicit human authority**.
 
@@ -23,7 +23,7 @@ My design approach: time-aware source records, a separate advisory reasoning lay
 | Case study | Problem addressed | Publicly documented evidence |
 | --- | --- | --- |
 | **[DIGITAL TWIN](case-studies/digital-twin.md)** | Personal AI can confuse historical memory, inference, and recommendation. | Private project README establishes the objective and research roadmap; conceptual architecture and proposed checks published here. |
-| **[AI OS Gateway](case-studies/ai-os-gateway.md)** | Can an assistant substitute a different drawing revision after approval? | [Explore four recorded checks](case-studies/gateway-drawing-approval.md) and the comparison tests a separate AI reviewer ran on the private prototype. |
+| **[AI OS Gateway](case-studies/ai-os-gateway.md)** | Can an assistant substitute a different drawing revision after approval? | [Try the interactive demo](https://jgaleas173-aios.github.io/ai-automation-portfolio/demos/drawing-approval.html) or [read the four results and comparison tests](case-studies/gateway-drawing-approval.md). |
 | **[AI OS Control Center](case-studies/ai-os-control-center.md)** | Project dashboards can be mistaken for approval or execution authority. | Private source and repository-level static checks were inspected; no live runtime validation claimed here. |
 | **[WorkflowKits](case-studies/workflowkits.md)** | Multi-stage AI development can lose scope, review independence, or its evidence trail. | A private source archive and governing documents were inspected; no fresh CI run established. |
 
@@ -43,7 +43,7 @@ My design approach: time-aware source records, a separate advisory reasoning lay
 
 A **documented design** is a statement of intent. An **inspected artifact** is evidence of what exists at a particular revision. A **passing check** applies only to the checks and version actually run. **Independent review** and **owner acceptance** are separate determinations.
 
-Every case study names important limitations. No production security certification, public runnable demo, or universal correctness claim is implied.
+Every case study names important limitations. The interactive Gateway demo displays recorded results from synthetic tests. It cannot issue drawings or run the private Gateway. No production security certification or universal correctness claim is implied.
 
 ## Scope and access
 
