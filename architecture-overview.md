@@ -48,4 +48,9 @@ This is a transferable **methodology**, not a claim that the current private AI 
 
 ## Evidence boundary
 
-*As of October 8, 2026*, the public case studies document selected private repository observations and design requirements. They do not establish completed end-to-end interoperability, independently reproduced system tests, production deployment, or performance improvements. The correct next public proof would be a separately approved synthetic demonstration with reproducible checks, not an unreviewed export of private working material.
+On December 20, 2026, the portfolio added two examples of checking a specific decision.
+
+- [DIGITAL TWIN](case-studies/digital-twin.md#offline-verification) tested when synthetic payment requests needed human review and whether saved results still matched the task.
+- [AI OS Gateway](case-studies/gateway-drawing-approval.md) tested whether approval for one drawing revision could carry over to another. The [interactive walkthrough](https://jgaleas173-aios.github.io/ai-automation-portfolio/demos/drawing-approval.html) displays the recorded outcomes.
+
+The projects were tested separately. Their integration and live operation remain unverified.

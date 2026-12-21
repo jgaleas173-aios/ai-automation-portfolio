@@ -1,10 +1,39 @@
 # DIGITAL TWIN — Evidence-Grounded Cognitive Decision Support
 
-[Back to portfolio](../README.md)
+[Back to portfolio](../README.md) · [Offline results](#offline-verification) · [Conceptual architecture](#conceptual-architecture)
 
-**A personal research and engineering project exploring a time-aware AI decision-support system with explicit evidence, privacy, and human oversight.**
+DIGITAL TWIN explores how a personal AI assistant can preserve a record of past decisions and still recommend a different choice when the evidence changes. I lead the requirements, design and review of this private, AI-assisted project.
 
-**Status:** Active research and private engineering work as of October 8, 2026. This is a public *case study*, not an open-source release or a claim of a deployed product.
+**December 20, 2026** · The r9 prototype met the agreed offline acceptance criteria. Formal qualification and live use remain on hold.
+
+## Offline verification
+
+**Should a request for a wire receipt trigger the same review as a request to send money?** The distinction matters in both directions. A missed conflict can leave a risky proposal unreviewed. A false alarm sends routine work to a reviewer.
+
+I used synthetic English requests to test how the prototype decides when a person needs to review a proposal. One test changed the recipient between the instruction and its supporting details. The prototype flagged the conflict. In another, the user wanted a receipt for a past transfer. The prototype treated it as a request for information. No money moved.
+
+| What we checked | Previous candidate | Final candidate |
+| --- | ---: | ---: |
+| Correct decisions on the same 192 payment scenarios | 116 of 192 | **192 of 192** |
+| Checks that saved test results belong to the right task and remain valid | 4 of 33 | **33 of 33** |
+
+The revised parser caught **68 missed reviews** and eliminated **8 unnecessary reviews**. In the final run, 140 cases required review and 52 stayed clear. The evaluation code also checked for duplicate task IDs and rejected saved results when the task had changed.
+
+### How the results were checked
+
+I froze the acceptance criteria before the final review. A separate AI-assisted verification run on the same machine used its own test driver. A clean replay reproduced all 40 saved reports byte for byte.
+
+- Across the full set, **1,764 of 1,764** scored decisions matched the frozen reference. The same decisions matched **1,760 of 1,764** original labels. In four cases where the system fell back to a conservative response, the frozen rules allowed an extra advisory check that the original labels excluded. The required safeguards stayed the same.
+- The 192 payment cases are part of that total. The suite includes repeated cases and wording variants. The 33 saved-result checks are counted separately.
+- One unscored timeout case still had an inconsistent audit flag. The evaluator rejected the result, but the flag alone could mislead someone reviewing the record.
+
+These results measure review decisions and the integrity of saved test results under simulated conditions. They leave open how well a live system would interpret new requests or predict a person's choices.
+
+## Source inventory
+
+I completed a read-only inventory of selected sources. I identified one duplicate entry and traced a separate correction back to its original record. Counting the same evidence twice could make a preference look better supported than it is. The source register stayed intact.
+
+I also tested a tool that checks an archive's directory without extracting files or reading message bodies. This inventory did not import personal conversations or establish a cognitive baseline.
 
 ## Problem
 
@@ -30,7 +59,7 @@ The research and engineering roadmap also includes:
 - **Source provenance:** Track the origin, timestamp, and confidence of information so an inference is not presented as a recorded fact.
 - **Temporal context:** Distinguish what was true or preferred at one point in time from what is currently supported.
 - **Evidence-based recommendations:** Keep the prediction of a person's likely choice separate from independent assessment of the available evidence.
-- **Evaluation:** Define future fidelity, decision-quality, and regression tests rather than relying on plausible-sounding output.
+- **Evaluation** — Extend regression testing to measure personal fidelity and decision quality against documented examples.
 - **Human control:** Require explicit authority for consequential external actions and keep sensitive personal sources private by default.
 
 These are documented design goals and workstreams, **not assertions that every module is implemented, integrated, or independently qualified**.
@@ -64,9 +93,9 @@ This example uses **synthetic information** to illustrate the intended behavior;
 | Evidence-based advice | Recommend B based on the newer evidence, with its source and uncertainty made explicit. |
 | Human authority | Present both perspectives and ask for a decision; do not automatically change the historical record or take external action. |
 
-## Proposed evaluation checks
+## Proposed evaluations for the wider system
 
-These are **evaluation candidates**, not completed or passing tests.
+The offline review above did not evaluate these end-to-end capabilities.
 
 | Test scenario | Expected result |
 | --- | --- |
@@ -93,10 +122,6 @@ The work demonstrates systems thinking, requirements engineering, traceability, 
 
 ## Evidence and current limitations
 
-*Documentation snapshot: October 8, 2026.*
+The offline results summarize a private evaluation of one component. The architecture and personal decision examples describe the wider research plan. Personal fidelity, live performance and end-to-end operation remain unverified.
 
-The private project's README identifies active research and engineering, the Historical Canon / Executive Twin distinction, and a milestone roadmap covering provenance, memory, decision modeling, evaluation, and later multimodal capabilities.
-
-That documentation establishes **project intent and recorded structure**, not successful end-to-end execution. No public demo, independently verified fidelity score, production deployment, clinical capability, or security certification is claimed. Sensitive source material, personal records, private architecture artifacts, and operational access details are intentionally excluded.
-
-The underlying implementation repository remains private. This case study is the public reference for employers and collaborators.
+The source code, original test records and personal materials remain private. This case study is the public reference for employers and collaborators.

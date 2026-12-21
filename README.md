@@ -12,17 +12,17 @@ This is a portfolio of **case studies**, not a source-code release or a claim of
 
 **[DIGITAL TWIN — Cognitive Decision Support](case-studies/digital-twin.md)**
 
-The challenge: personalized AI must distinguish what a person previously said from what a model infers and what current evidence supports.
+A personal assistant should be able to explain why today's evidence points away from yesterday's preference. The DIGITAL TWIN design keeps the historical record separate from the recommendation and leaves the decision with the person.
 
-My design approach: time-aware source records, a separate advisory reasoning layer, explicit contradiction handling, and human control. The case study contains a conceptual architecture, a hypothetical decision example, and proposed evaluation criteria.
+I tested one part of that design. When should the assistant ask for human review? On **192 synthetic payment scenarios**, the revised prototype caught 68 missed reviews and removed eight false alarms. [See the before-and-after results and scoring limits](case-studies/digital-twin.md#offline-verification).
 
-**Status:** Active private research and engineering; no publicly validated end-to-end deployment.
+**Status** · The r9 offline review is complete. Personal prediction remains untested, and live use is on hold.
 
 ## Selected engineering work
 
 | Case study | Problem addressed | Publicly documented evidence |
 | --- | --- | --- |
-| **[DIGITAL TWIN](case-studies/digital-twin.md)** | Personal AI can confuse historical memory, inference, and recommendation. | Private project README establishes the objective and research roadmap; conceptual architecture and proposed checks published here. |
+| **[DIGITAL TWIN](case-studies/digital-twin.md)** | Personal AI can confuse historical memory, inference, and recommendation. | [Offline review results](case-studies/digital-twin.md#offline-verification), [source inventory](case-studies/digital-twin.md#source-inventory) and the [proposed architecture](case-studies/digital-twin.md#conceptual-architecture). |
 | **[AI OS Gateway](case-studies/ai-os-gateway.md)** | Can an assistant substitute a different drawing revision after approval? | [Try the interactive demo](https://jgaleas173-aios.github.io/ai-automation-portfolio/demos/drawing-approval.html) or [read the four results and comparison tests](case-studies/gateway-drawing-approval.md). |
 | **[AI OS Control Center](case-studies/ai-os-control-center.md)** | Project dashboards can be mistaken for approval or execution authority. | Private source and repository-level static checks were inspected; no live runtime validation claimed here. |
 | **[WorkflowKits](case-studies/workflowkits.md)** | Multi-stage AI development can lose scope, review independence, or its evidence trail. | A private source archive and governing documents were inspected; no fresh CI run established. |
@@ -51,4 +51,4 @@ The operational source repositories are intentionally private to protect working
 
 For hiring teams, start with [DIGITAL TWIN](case-studies/digital-twin.md), then review the [project map](architecture-overview.md) and the other case studies based on the role.
 
-*The original evidence snapshot dates to October 8, 2026. The Gateway drawing walkthrough was added on December 20, 2026.*
+*Original portfolio dated October 8, 2026. Updated December 20, 2026 with the DIGITAL TWIN offline results and Gateway drawing walkthrough.*
